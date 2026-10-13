@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "mode": "full",
+  "commit_sha": "03f65269525933f556e9631c3da3bc3110adde97",
+  "author": "gontescuruxandra@yahoo.com",
+  "timestamp": "2026-10-13T14:03:45+03:00",
+  "detection": {
+    "ai_assisted": false,
+    "method": "none",
+    "tool": "unknown",
+    "model": "",
+    "confidence": 0.0
+  },
+  "stats": {
+    "total_additions": 10,
+    "total_deletions": 8,
+    "ai_additions": 0,
+    "ai_deletions": 0,
+    "human_additions": 10,
+    "human_deletions": 8
+  },
+  "files": {
+    "README.md": {
+      "ai_additions": 0,
+      "human_additions": 6,
+      "ai_deletions": 0,
+      "human_deletions": 5
+    },
+    "REPRODUCIBILITY.md": {
+      "ai_additions": 0,
+      "human_additions": 1,
+      "ai_deletions": 0,
+      "human_deletions": 1
+    },
+    "configs/selected_configurations.json": {
+      "ai_additions": 0,
+      "human_additions": 1,
+      "ai_deletions": 0,
+      "human_deletions": 1
+    },
+    "results/README.md": {
+      "ai_additions": 0,
+      "human_additions": 2,
+      "ai_deletions": 0,
+      "human_deletions": 1
+    }
+  }
+}
