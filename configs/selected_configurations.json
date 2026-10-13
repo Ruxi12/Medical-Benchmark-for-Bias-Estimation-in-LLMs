@@ -1,5 +1,5 @@
 {
-  "selection_source": "BiasEstimation article",
+  "selection_source": "A Medical Benchmark for Bias Estimation in Large Language Models",
   "reported_metrics_are_transcribed_not_remeasured": true,
   "methods": {
     "tfidf_svm": {

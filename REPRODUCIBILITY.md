@@ -3,7 +3,7 @@
 ## Scope
 
 This repository provides the selected configurations associated with the
-BiasEstimation article's comparison of bias-classification methods.
+article *A Medical Benchmark for Bias Estimation in Large Language Models*.
 `results/reported_metrics.csv` contains the reported fold-level macro-F1
 scores and their averages.
 

@@ -1,9 +1,10 @@
-# BiasEstimation: selected configurations
+# A Medical Benchmark for Bias Estimation in Large Language Models
 
-This repository accompanies the BiasEstimation article and provides the selected
-configurations for its bias-classification experiments. It includes classical
-baselines, neural classifiers, in-context learning, LoRA fine-tuning, and
-stacking under a leave-one-LLM-out evaluation protocol.
+This repository accompanies the article *A Medical Benchmark for Bias
+Estimation in Large Language Models* and provides the selected configurations
+for its bias-classification experiments. It includes classical baselines,
+neural classifiers, in-context learning, LoRA fine-tuning, and stacking under
+a leave-one-LLM-out evaluation protocol.
 
 The benchmark comprises 261 clinical prompts and 5,220 annotated responses
 from Meditron, OpenBioLLM, BiMedIx, and GPT-4o. The classification labels are

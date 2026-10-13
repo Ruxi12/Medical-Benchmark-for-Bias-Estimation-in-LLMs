@@ -1,7 +1,8 @@
 # Reported classification results
 
 `reported_metrics.csv` contains the fold-level macro-F1 scores and averages
-from the main method-comparison table in the BiasEstimation article.
+from the main method-comparison table in *A Medical Benchmark for Bias
+Estimation in Large Language Models*.
 Each fold holds out one of the four response-generating LLMs: Meditron,
 OpenBioLLM, BiMedIx, or GPT-4o (`ChatGPT4o` in the data and scripts).
 
