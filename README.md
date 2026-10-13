@@ -114,11 +114,12 @@ The classical scripts also save predictions and fold metrics.
 
 ## Data, credentials, and model artifacts
 
-The benchmark data, trained weights, and per-example reference predictions
-are not bundled with this repository. Credentials, raw CSVs, generated
-outputs, and model weights are excluded by `.gitignore`. Never commit `.env`
-or service-account JSON files. Model and dataset licenses and distribution
-permissions must be respected when sharing additional artifacts.
+The benchmark dataset is bundled under `data/` in XLSX and JSON formats.
+The experiment scripts consume a UTF-8 CSV export of the XLSX `Responses`
+worksheet. Trained weights and per-example reference predictions are not
+bundled. Credentials, raw CSV exports, generated outputs, and model weights
+are excluded by `.gitignore`. Never commit `.env` or service-account JSON
+files.
 
 ## Lightweight checks
 

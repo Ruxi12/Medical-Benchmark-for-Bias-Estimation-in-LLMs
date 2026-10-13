@@ -6,6 +6,7 @@ credentials*.json
 *service_account*.json
 data/*.csv
 data/*.xlsx
+!data/Medical Prompts Dataset.xlsx
 runs/
 __pycache__/
 *.py[cod]
