@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "mode": "full",
+  "commit_sha": "2d694eb4205d2daae243d13efcb76b0b51af2393",
+  "author": "gontescuruxandra@yahoo.com",
+  "timestamp": "2026-10-13T13:56:59+03:00",
+  "detection": {
+    "ai_assisted": true,
+    "method": "heuristic",
+    "tool": "copilot",
+    "model": "",
+    "confidence": 0.9
+  },
+  "stats": {
+    "total_additions": 12082,
+    "total_deletions": 22,
+    "ai_additions": 12082,
+    "ai_deletions": 22,
+    "human_additions": 0,
+    "human_deletions": 0
+  },
+  "files": {
+    ".gitignore": {
+      "ai_additions": 1,
+      "human_additions": 0,
+      "ai_deletions": 0,
+      "human_deletions": 0
+    },
+    "README.md": {
+      "ai_additions": 6,
+      "human_additions": 0,
+      "ai_deletions": 5,
+      "human_deletions": 0
+    },
+    "data/Medical Prompts Dataset.xlsx": {
+      "ai_additions": 0,
+      "human_additions": 0,
+      "ai_deletions": 0,
+      "human_deletions": 0
+    },
+    "data/README.md": {
+      "ai_additions": 16,
+      "human_additions": 0,
+      "ai_deletions": 17,
+      "human_deletions": 0
+    },
+    "data/medical_prompts_dataset.json": {
+      "ai_additions": 12059,
+      "human_additions": 0,
+      "ai_deletions": 0,
+      "human_deletions": 0
+    }
+  }
+}
